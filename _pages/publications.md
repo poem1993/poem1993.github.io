@@ -26,10 +26,6 @@ nav_order: 2
 - **Lee, E. H.**, & Choi, J. N. _Ethical Leadership and Employee Creativity._ Under review at _Applied Psychology_.
 - **Lee, E. H.**, & Wakslak, C. J. _Empathy Reception._ Under review at _Organizational Behavior and Human Decision Processes_.
 
-## books
-
-- Kim, M. U., & **Lee, E. H.** _A Journey to Organizational Psychology I & II._ Manuscript under revision.
-
 ## research in progress
 
 - **Lee, E. H.**, Yin, Y., Jia, N., & Wakslak, C. J. _The AI Productivity Trap, and How to Avoid It._ In preparation for _Harvard Business Review_.
