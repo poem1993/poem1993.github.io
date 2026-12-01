@@ -14,7 +14,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I am a Ph.D. candidate in Business Administration (**Management and Organization**, focus: Organizational Behavior) at the **USC Marshall School of Business**. I expect to graduate in **May 2028**.
+I am a Ph.D. candidate in Business Administration (**Management and Organization**, focus: Organizational Behavior) at the **USC Marshall School of Business**.
 
 My research examines how **artificial intelligence reshapes human agency, experiences, and interpersonal dynamics at work**. I combine organizational behavior theory with **experimental and field research** to study:
 
