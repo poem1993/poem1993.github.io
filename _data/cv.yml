@@ -1,0 +1,136 @@
+- title: General Information
+  type: map
+  contents:
+    - name: Full Name
+      value: Elena Hayoung Lee
+    - name: Affiliation
+      value: Marshall School of Business, University of Southern California
+    - name: Location
+      value: Los Angeles, CA, USA
+    - name: Email
+      value: Elena.Lee@marshall.usc.edu
+    - name: Research Interests
+      value: Human-AI collaboration and decision-making in organizations; psychological and social consequences of AI use at work; AI-mediated emotional interactions and empathy; human agency, expertise, and meaningful work in AI-augmented organizations; ethics and morality
+
+- title: Education
+  type: time_table
+  contents:
+    - title: Ph.D. Candidate, Business Administration (Management and Organization)
+      institution: University of Southern California, Los Angeles, CA
+      year: 2022 – 2028 (expected)
+      description:
+        - "Focus: Organizational Behavior. GPA 3.95/4.0. Expected graduation: May 2028."
+    - title: M.S., Business Administration (Organizational Behavior and Human Resource Management)
+      institution: Seoul National University, Seoul, Korea
+      year: 2022
+      description:
+        - "GPA 4.0/4.0."
+    - title: B.S., Business Administration
+      institution: Yonsei University, Seoul, Korea
+      year: 2018
+      description:
+        - "GPA 3.88/4.0 (major 3.92/4.0); highest honors, full scholarship."
+
+- title: Organized Symposia
+  type: list
+  contents:
+    - "Co-organizer and co-chair (with A. Ferragamo). <em>Artificial Intelligence at Work: The Effect of AI on Perceiving and Interacting with Others.</em> Academy of Management, Philadelphia, PA, 2026 (OB & ODC sponsored)."
+    - "Co-organizer and co-chair (with A. Ferragamo). <em>The Human Side of AI at Work: How AI Usage Affects the Perceptions of Work and Workplace Behaviors.</em> Academy of Management, Copenhagen, Denmark, 2025 (OB, ODC & CDTO sponsored)."
+    - "Chair. <em>Behavioral Insights into Human Interactions and Social Decision-Making.</em> Society for Personality and Social Psychology, Denver, CO, 2025."
+
+- title: Selected Conference Presentations
+  type: list
+  contents:
+    - "Lee, E. H., Kwon, D., & Wakslak, C. J. (2026). The Double-Edged Impact of Using Artificial Intelligence for Emotional Labor. Academy of Management, Philadelphia, PA; International Association for Conflict Management, Vienna, Austria."
+    - "Lee, E. H., Yin, Y., Jia, N., & Wakslak, C. J. (2026). Relying on AI at Work: Psychological Consequences of Using Generative AI. Academy of Management, Philadelphia, PA."
+    - "Lee, E. H., Yin, Y., Jia, N., & Wakslak, C. J. (2026). Active Collaboration or Passive Reliance? How AI Use Transforms the Experience of Work. SIOP, New Orleans, LA. <strong>Top-rated Technology/AI theme-track submission.</strong>"
+    - "Lee, E. H., & Wakslak, C. J. (2026). The Double-Edged Impact of Using Artificial Intelligence for Emotional Labor. SIOP, New Orleans, LA. <strong>Top-rated Technology/AI theme-track submission.</strong>"
+    - "Lee, E. H., & Kim, P. H. (2026). The Implications of Formal and Informal Power for Apology Avoidance After a Transgression. Academy of Management, Philadelphia, PA."
+    - "Lee, E. H., & Wiltermuth, S. (2026). Beneath the Brutality: How Abusive Supervision Unintentionally Sparks Empathy and Prosocial Behavior. Society for Personality and Social Psychology, Chicago, IL."
+    - "Lee, E. H., Yin, Y., Jia, N., & Wakslak, C. J. (2025). How Confident Are You With and Without AI? Psychological Consequences of Using Generative AI. Academy of Management, Copenhagen, Denmark."
+    - "Lee, E. H., & Kim, P. H. (2025). Power and Apology: When and Why the Powerful May or May Not Apologize. International Association for Conflict Management, Burlington, VT."
+    - "Lee, E. H., & Wakslak, C. J. (2025). The Silent Side of Empathy: Understanding How Empathy is Received. Society for Personality and Social Psychology, Denver, CO."
+    - "Lee, E. H. (2021). I know you are probably burned out, but can you still help me out? Where the Role of Empathy Shines Through. Korean Academy of Management, Seoul, Korea."
+    - "Lee, E. H. (2021). Compassion is All You Need: How Compassionate Employees Save a Team with an Abusive Supervisor. Korean Academy of Management, Seoul, Korea."
+
+- title: Research Experience
+  type: time_table
+  contents:
+    - title: Field Research Manager
+      institution: USC Marshall School of Business, Los Angeles, CA
+      year: 2022 – 2026
+      description:
+        - Managed field studies, coordinated survey materials, and collected and analyzed field data.
+    - title: Head Research Assistant for Prof. Jin Nam Choi
+      institution: Seoul National University, Seoul, Korea
+      year: 2019 – 2022
+      description:
+        - Designed studies, collected and analyzed data, conducted literature reviews across organizational behavior topics, and contributed to manuscripts.
+    - title: Undergraduate Researcher
+      institution: Yonsei University, Seoul, Korea
+      year: 2018
+      description:
+        - Conducted literature reviews and quantitative analyses on motivation, goal orientation, and meaning; wrote a research paper.
+
+- title: Teaching Experience
+  type: time_table
+  contents:
+    - title: Lecturer, Organizational Behavior and Leadership
+      institution: USC Marshall School of Business
+      year: Summer 2025
+    - title: Teaching Assistant, Organizational Behavior and Leadership
+      institution: USC Marshall School of Business
+      year: Spring 2025
+    - title: Teaching Assistant, Introduction to Organizational Behavior and Graduate Seminar in Organizational Behavior
+      institution: Seoul National University
+      year: 2019 – 2022
+
+- title: Professional and Leadership Experience
+  type: time_table
+  contents:
+    - title: Co-founder and Principal
+      institution: DOCS Academy
+      year: 2017 – 2022
+      description:
+        - Recruited and managed 25 staff and teachers from diverse national backgrounds; taught English to 400 students.
+    - title: National Representative for Korea
+      institution: Korean Campus Crusade for Christ
+      year: 2017 – 2018
+      description:
+        - Organized and led national conferences (10,000 attendees), weekly conferences (300 attendees), and senior leadership meetings.
+
+- title: Honors and Awards
+  type: time_table
+  contents:
+    - title: Marshall James S. Ford Award, USC Marshall (annual award to one Marshall PhD student; $5,000)
+      year: 2026
+    - title: Marshall Mini Grant Award, USC Marshall (outstanding contribution to Marshall research; $4,000)
+      year: 2026
+    - title: Marshall PhD Student Outstanding Researcher Award, USC Marshall (annual award to one PhD student; $500)
+      year: 2026
+    - title: Marshall Dissertation Completion Funding Award, USC Marshall (outstanding dissertation proposal; $3,000)
+      year: 2026
+    - title: SIOP Student Travel Award ($500)
+      year: 2026
+    - title: USC Marshall Graduate Tuition & Stipend
+      year: 2022 – 2026
+    - title: Lecture/Research Scholarship, Seoul National University
+      year: 2020
+    - title: Academic Excellence (Highest Honors) Scholarship, Seoul National University
+      year: 2019
+    - title: Academic Excellence (Honors) Awards, Yonsei University
+      year: 2017 – 2018
+    - title: Full Undergraduate Tuition Scholarship & Stipend, Ilju Foundation
+      year: 2014 – 2018
+    - title: Academic Excellence (Highest Honors) Scholarship, Yonsei University
+      year: 2013
+
+- title: Methods, Technical Skills, and Languages
+  type: map
+  contents:
+    - name: Research Methods
+      value: Experimental study design, field survey research, qualitative & quantitative data analysis
+    - name: Statistical Software
+      value: R (proficient), SPSS (proficient), Mplus (intermediate), HLM (intermediate)
+    - name: Languages
+      value: English, Korean
