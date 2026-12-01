@@ -21,10 +21,10 @@ nav_order: 2
 
 ## manuscripts under review
 
-- **Lee, E. H.**, Kwon, D., & Wakslak, C. J. _Does AI Only Lighten the Load? Countervailing Effects of AI-Mediated Emotional Labor._ Under review at _Journal of Applied Psychology_.
-- **Lee, E. H.**, & Kim, P. H. _When Apologies Threaten Power: The Implications of Structural and Psychological Power for Apology Avoidance in Organizations._ Under review at _Organization Science_.
-- **Lee, E. H.**, & Choi, J. N. _Just Ethical or Too Ethical? Three Dimensions of Ethical Leadership and Follower Creativity._ Under review at _Applied Psychology_.
-- **Lee, E. H.**, & Wakslak, C. J. _Who Receives Empathy? How Trait Empathy Shapes Empathy Reception._ Under review at _Organizational Behavior and Human Decision Processes_.
+- **Lee, E. H.**, Kwon, D., & Wakslak, C. J. _AI-Mediated Emotional Labor._ Under review at _Journal of Applied Psychology_.
+- **Lee, E. H.**, & Kim, P. H. _Power and Apology Avoidance in Organizations._ Under review at _Organization Science_.
+- **Lee, E. H.**, & Choi, J. N. _Ethical Leadership and Employee Creativity._ Under review at _Applied Psychology_.
+- **Lee, E. H.**, & Wakslak, C. J. _Empathy Reception._ Under review at _Organizational Behavior and Human Decision Processes_.
 
 ## books
 
