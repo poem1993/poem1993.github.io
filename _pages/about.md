@@ -18,10 +18,10 @@ I am a Ph.D. candidate in Business Administration (**Management and Organization
 
 My research examines how **artificial intelligence reshapes human agency, experiences, and interpersonal dynamics at work**. I combine organizational behavior theory with **experimental and field research** to study:
 
-- **Human–AI Collaboration** — how relying on versus actively collaborating with AI shapes self-efficacy, ownership, meaning, and decision-making in organizations.
-- **AI-Mediated Emotion & Empathy** — how people give and receive empathy through AI, and the countervailing effects of using AI for emotional labor.
-- **Agency, Expertise & Meaningful Work** — what happens to human expertise and meaning in AI-augmented organizations.
-- **Ethics & Morality** — ethical leadership, apology and power, moral contagion, and moral blindness in organizations.
+- **Human–AI Collaboration and the Future of Work** — how different forms of human-AI collaboration shape employees’ psychological experiences, capabilities, decision-making, and meaningful work.
+- **AI-Mediated Emotion and Empathy** — how AI transforms the experience of giving and receiving empathy, the benefits and costs of AI-mediated emotional labor, and the implications for human relationships.
+- **Interpersonal Dynamics and Prosocial Behavior** — how empathy, social support, and interpersonal perceptions shape employees’ relationships, helping behaviors, and experiences at work.
+- **Ethics, Morality, and Leadership** — how ethical leadership, power, moral judgments, and organizational wrongdoing shape employees’ attitudes, decisions, and behaviors.
 
 My work has appeared in **Scientific Reports**, **EMNLP**, and **Current Opinion in Psychology**, and I have co-organized symposia on AI at work at the **Academy of Management** annual conference (2025, 2026). In 2026 I received the **Marshall James S. Ford Award** and the **Marshall PhD Student Outstanding Researcher Award**.
 
