@@ -16,7 +16,7 @@ social: true # includes social icons at the bottom of the page
 
 I am a Ph.D. candidate in Business Administration (**Management and Organization**, focus: Organizational Behavior) at the **USC Marshall School of Business**.
 
-My research examines how **artificial intelligence reshapes human agency, experiences, and interpersonal dynamics at work**. I combine organizational behavior theory with **experimental and field research** to study:
+My research illuminates how **artificial intelligence transforms human experiences, capabilities, and interpersonal dynamics at work**. Drawing on organizational behavior theory and a **multimethod research approach** that integrates experimental, field, and archival studies, as well as quantitative and qualitative methods, I investigate four interconnected research areas.
 
 - **Human–AI Collaboration and the Future of Work** — how different forms of human-AI collaboration shape employees’ psychological experiences, capabilities, decision-making, and meaningful work.
 - **AI-Mediated Emotion and Empathy** — how AI transforms the experience of giving and receiving empathy, the benefits and costs of AI-mediated emotional labor, and the implications for human relationships.
