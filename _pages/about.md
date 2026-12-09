@@ -22,6 +22,6 @@ My research illuminates how **artificial intelligence transforms human experienc
 - **Interpersonal Dynamics and Prosocial Behavior** — how empathy, social support, and interpersonal perceptions shape employees’ relationships, helping behaviors, and experiences at work.
 - **Ethics, Morality, and Leadership** — how ethical leadership, power, moral judgments, and organizational wrongdoing shape employees’ attitudes, decisions, and behaviors.
 
-My work has appeared in **Scientific Reports**, **EMNLP**, and **Current Opinion in Psychology**, and I have co-organized symposia on AI at work at the **Academy of Management** annual conference (2025, 2026). In 2026 I received the **Marshall James S. Ford Award** and the **Marshall PhD Student Outstanding Researcher Award**.
+My work has appeared in **Scientific Reports**, **EMNLP**, **Current Opinion in Psychology**, **Technological Forecasting and Social Change**, and **AOM Proceedings**.
 
 Before USC, I earned an **M.S. in Business Administration (OB/HRM) from Seoul National University** and a **B.S. in Business Administration from Yonsei University** (highest honors). I also co-founded and led **DOCS Academy**, an English education academy, for five years.
