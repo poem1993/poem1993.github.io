@@ -108,6 +108,14 @@
               {% endif %}
             {% endif %}
           {% endfor %}
+          {% if site.scholar_userid %}
+            <!-- Google Scholar -->
+            <li class="nav-item">
+              <a class="nav-link" href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" target="_blank" rel="noopener" title="Google Scholar"
+                ><i class="ai ai-google-scholar"></i> Google Scholar</a
+              >
+            </li>
+          {% endif %}
           {% if site.search_enabled %}
             <!-- Search -->
             <li class="nav-item">
