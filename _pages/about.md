@@ -24,4 +24,4 @@ My research illuminates how **artificial intelligence transforms human experienc
 
 My work has appeared in **Scientific Reports**, **EMNLP**, **Current Opinion in Psychology**, **Technological Forecasting and Social Change**, and **AOM Proceedings**.
 
-Before USC, I earned an **M.S. in Business Administration (OB/HRM) from Seoul National University** and a **B.S. in Business Administration from Yonsei University** (highest honors). I also co-founded and led **DOCS Academy**, an English education academy, for five years.
+Before USC, I completed an **M.S. in Business Administration (OB/HRM) from Seoul National University** and a **B.S. in Business Administration from Yonsei University** (highest honors). I also co-founded and led **DOCS Academy**, an English education academy, for five years.
