@@ -13,7 +13,7 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I am a Ph.D. candidate in Business Administration (**Management and Organization**, focus: Organizational Behavior) at the **[USC Marshall School of Business](https://www.marshall.usc.edu/)**.
+I am a Ph.D. candidate in **Management & Organization** (Focus: Organizational Behavior) at the **[University of Southern California (USC) Marshall School of Business](https://www.marshall.usc.edu/)**.
 
 My research illuminates how **artificial intelligence transforms human experiences, capabilities, and interpersonal dynamics at work**. Drawing on organizational behavior theory and a **multimethod research approach** that integrates experimental, field, and archival studies, as well as quantitative and qualitative methods, I investigate four interconnected research areas.
 
