@@ -129,7 +129,7 @@
   type: map
   contents:
     - name: Research Methods
-      value: Experimental study design, field survey research, qualitative & quantitative data analysis
+      value: Experimental study, field survey study, archival study, qualitative & quantitative data analysis
     - name: Statistical Software
       value: R (proficient), SPSS (proficient), Mplus (intermediate), HLM (intermediate)
     - name: Languages
