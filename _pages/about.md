@@ -19,7 +19,7 @@ My research illuminates how **artificial intelligence transforms human experienc
 
 - **Human–AI Collaboration and the Future of Work** — how different forms of human-AI collaboration shape employees’ psychological experiences, capabilities, decision-making, and meaningful work.
 - **AI-Mediated Emotion and Empathy** — how AI transforms the experience of giving and receiving empathy, the benefits and costs of AI-mediated emotional labor, and the implications for human relationships.
-- **Interpersonal Dynamics and Prosocial Behavior** — how empathy, social support, and interpersonal perceptions shape employees’ relationships, helping behaviors, and experiences at work.
+- **Interpersonal Dynamics and Prosocial Behavior** — how leadership, power dynamics, and interpersonal perceptions shape interpersonal relationships, helping, organizational citizenship behaviors, and performance in organizations.
 - **Ethics, Morality, and Leadership** — how ethical leadership, power, moral judgments, and organizational wrongdoing shape employees’ attitudes, decisions, and behaviors.
 
 My work has appeared in **Scientific Reports**, **EMNLP**, **Current Opinion in Psychology**, **Technological Forecasting and Social Change**, and **AOM Proceedings**.
