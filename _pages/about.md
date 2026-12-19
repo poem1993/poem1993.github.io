@@ -17,9 +17,9 @@ I am a Ph.D. candidate in **Management & Organization** (Focus: Organizational B
 
 My research illuminates the **psychological, emotional, and interpersonal processes that shape human experiences and behavior at work**, with particular attention to how emerging technologies and organizational contexts transform these processes. Drawing on organizational behavior theory and a **multimethod research approach** that integrates experimental, field, and archival studies, as well as quantitative and qualitative methods, I investigate four interconnected research areas.
 
-- **Human–AI Interaction and the Future of Work** — how human–AI interactions and different forms of AI integration shape employees’ psychological experiences, human agency, capabilities, decision making, well-being, and meaningful work.
-- **Empathy, Emotion Regulation, and Social Connection** — how individuals experience, express, and receive empathy, how emotional processes shape psychological well-being and interpersonal relationships, and how emerging technologies transform these experiences.
-- **Interpersonal Dynamics and Prosocial Behavior** — how leadership, power, interpersonal perceptions, and workplace experiences shape social relationships, cooperation, helping, organizational citizenship behavior, and individual and collective functioning.
+- **Human–AI Collaboration and the Future of Work** — how human–AI interactions and different forms of AI integration shape employees’ psychological experiences, human agency, capabilities, decision making, well-being, and meaningful work.
+- **Empathy and Emotion Regulation** — how individuals experience, express, and receive empathy, how emotion regulation relates to interpersonal relationships and organizational outcomes, and how emerging technologies transform these experiences.
+- **Interpersonal Relationships and Prosocial Behavior** — how leadership, power, interpersonal perceptions, and workplace experiences influence social relationships, cooperation, helping, organizational citizenship behavior, and individual and team performance.
 - **Morality, Ethics, and Repair** — how individuals perceive, evaluate, and navigate morally complex organizational environments, make ethical decisions, respond to moral transgressions, and seek to redress harm and repair damaged interpersonal relationships.
 
 My work has appeared in **Scientific Reports**, **EMNLP**, **Current Opinion in Psychology**, **Technological Forecasting and Social Change**, and **AOM Proceedings**.
